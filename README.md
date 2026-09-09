@@ -1,5 +1,5 @@
 Hi, I'm Sachi Mathur
-I'm an Mtech in Computer Science (Cybersecurity) student from Vellore Institute of Technology,Tamil Nadu, India with a focused interest in cybersecurity — specifically identity security, authentication systems, and how attackers bypass them.
+I'm an Mtech in Computer Science (Cybersecurity) student from Vellore Institute of Technology,Tamil Nadu, India with a focused interest in cybersecurity and data science — specifically identity security, authentication systems, and how attackers bypass them.
 I learn by building. Every project here started with a question like "how does this attack actually work?" or "what makes a password genuinely secure?" — and ended with working code.
 
 Projects
